@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "LLM 指令兜底",
+    "description": "为缺少 instructions 字段的 Responses 请求补上一段中性指令，避免兼容网关把自己那套系统提示词塞进上下文。默认不命中任何主机，需在配置里指定网关域名后生效；响应与流式原样透传。",
+    "detail": "docs/DETAIL.md"
+  }
+}

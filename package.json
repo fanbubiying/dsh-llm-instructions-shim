@@ -1,0 +1,50 @@
+{
+  "name": "dsh-llm-instructions-shim",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adds a neutral default `instructions` field to Responses API requests that omit it, so an OpenAI-compatible gateway stops injecting its own system prompt. Inert until `hosts` is configured.",
+  "license": "MIT",
+  "author": "fanbubiying",
+  "homepage": "https://github.com/fanbubiying/dsh-llm-instructions-shim#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fanbubiying/dsh-llm-instructions-shim.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fanbubiying/dsh-llm-instructions-shim/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "openai-compatible",
+    "instructions"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": "^0.2.3-alpha.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

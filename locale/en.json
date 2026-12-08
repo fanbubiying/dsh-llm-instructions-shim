@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "LLM instructions shim",
+    "description": "Fills a neutral `instructions` field into Responses API requests that omit it, so a gateway stops injecting its own system prompt. Inert until `hosts` is configured; responses stream through untouched.",
+    "detail": "docs/DETAIL.md"
+  }
+}

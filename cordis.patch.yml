@@ -1,0 +1,10 @@
+- insert:
+    - id: llm-instructions-shim
+      name: 'dsh-llm-instructions-shim'
+      config:
+        # 默认不命中任何主机：装好后必须在这里补上你自己的网关域名，插件才会接管请求。
+        # 也可以留空，改成在自己的 profile patch 里按同一个 id 覆盖 hosts。
+        hosts: []
+        # 最小占位：网关按「非空真值」判断用户是否提供了 instructions。
+        # 实测空字符串、空格、null 都会被当成「没提供」，仍然会被注入。
+        instructions: '.'

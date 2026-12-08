@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="LLM instructions shim">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1f2937"/>
+  <path d="M14 20h20" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M14 30h28" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M14 40h16" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="46" cy="40" r="10" fill="#22c55e"/>
+  <path d="M41.5 40.2l3.2 3.2 6-6.2" stroke="#0b1220" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
